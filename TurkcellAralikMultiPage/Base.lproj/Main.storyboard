@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="lep-zc-d7i">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="Zyf-Ch-CCn">
+            <objects>
+                <viewController id="Y1a-11-zgp" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="0o1-KP-JmY">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="FS5-3l-Pbu">
+                                <rect key="frame" x="16" y="351.33333333333331" width="408" height="253.66666666666669"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="A7O-k0-hHS">
+                                        <rect key="frame" x="0.0" y="0.0" width="408" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1RZ-uT-4dz">
+                                        <rect key="frame" x="0.0" y="54" width="408" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="ET3-se-8FO">
+                                        <rect key="frame" x="0.0" y="108" width="408" height="37"/>
+                                        <color key="color" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </activityIndicatorView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Mok-dd-Yi5">
+                                        <rect key="frame" x="0.0" y="165.00000000000006" width="408" height="34.333333333333343"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Giriş Yap">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleBody"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <segue destination="YQm-qs-kLa" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="RD6-mj-2mP"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EWB-gI-Yfh">
+                                        <rect key="frame" x="0.0" y="219.33333333333331" width="408" height="34.333333333333343"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Kaydol">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleBody"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <segue destination="IwP-UM-xy1" kind="show" id="Saw-4B-DWg"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="b8E-a9-FS2"/>
+                        <color key="backgroundColor" systemColor="systemCyanColor"/>
+                        <constraints>
+                            <constraint firstItem="FS5-3l-Pbu" firstAttribute="centerY" secondItem="0o1-KP-JmY" secondAttribute="centerY" id="0xW-FK-P1k"/>
+                            <constraint firstItem="FS5-3l-Pbu" firstAttribute="centerX" secondItem="0o1-KP-JmY" secondAttribute="centerX" id="2yJ-h5-ifd"/>
+                            <constraint firstItem="FS5-3l-Pbu" firstAttribute="leading" secondItem="b8E-a9-FS2" secondAttribute="leading" constant="16" id="Ck5-7v-02X"/>
+                            <constraint firstItem="b8E-a9-FS2" firstAttribute="trailing" secondItem="FS5-3l-Pbu" secondAttribute="trailing" constant="16" id="xDj-tv-ass"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="LC9-gg-XYq"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="99D-A7-uUc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-4315.909090909091" y="692.88702928870293"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="fks-gp-SgK">
+            <objects>
+                <viewController id="2Bt-CY-ViQ" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Dmc-uX-SDF">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y5P-Q0-frQ">
+                                <rect key="frame" x="137" y="458" width="129" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Sonraki Ekran"/>
+                                <connections>
+                                    <segue destination="BYZ-38-t0r" kind="show" id="0kE-h6-ey1"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Unj-pX-UYd"/>
+                        <color key="backgroundColor" systemColor="systemTealColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="E9t-Oe-zgN"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="eGY-ZC-hnO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-432.27272727272731" y="60.878661087866114"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="TurkcellAralikMultiPage" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="26" translatesAutoresizingMaskIntoConstraints="NO" id="MU9-1T-CJ1">
+                                <rect key="frame" x="123.33333333333333" y="400.66666666666669" width="193.66666666666669" height="155.00000000000006"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nld-u7-Nja">
+                                        <rect key="frame" x="0.0" y="0.0" width="193.66666666666666" height="34.333333333333336"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="UI'dan Modal İle Açma"/>
+                                        <connections>
+                                            <segue destination="ctb-ld-8Aj" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="OKM-qX-PVK"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TCj-ja-2FP">
+                                        <rect key="frame" x="0.0" y="60.333333333333314" width="193.66666666666666" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Kod ile Açma"/>
+                                        <connections>
+                                            <action selector="openSecondVC:" destination="BYZ-38-t0r" eventType="touchUpInside" id="fh1-Sx-Bgy"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vlD-Hm-Deo">
+                                        <rect key="frame" x="0.0" y="120.66666666666667" width="193.66666666666666" height="34.333333333333329"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Push Navigation"/>
+                                        <connections>
+                                            <segue destination="ctb-ld-8Aj" kind="show" id="ou9-FG-Pr2"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="MU9-1T-CJ1" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="6G7-zo-sXo"/>
+                            <constraint firstItem="MU9-1T-CJ1" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="PY7-hp-Wtb"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="LQy-Sh-Zom"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="351.81818181818187" y="59.6234309623431"/>
+        </scene>
+        <!--SecondVC-->
+        <scene sceneID="GpW-Iu-CHp">
+            <objects>
+                <viewController storyboardIdentifier="SecondVC" id="ctb-ld-8Aj" customClass="SecondVC" customModule="TurkcellAralikMultiPage" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="aVl-oB-uuL">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9N1-qc-xNa">
+                                <rect key="frame" x="353" y="136" width="69" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Kapat"/>
+                                <connections>
+                                    <action selector="backButtonTapped:" destination="ctb-ld-8Aj" eventType="touchUpInside" id="dSb-VV-xpd"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="S5g-JQ-Nxf">
+                                <rect key="frame" x="182.66666666666666" y="774" width="74.999999999999972" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                                <connections>
+                                    <segue destination="z9x-6A-tzy" kind="presentation" id="Hgv-QG-75J"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fem-dv-5NP">
+                                <rect key="frame" x="59" y="369" width="78" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Logout"/>
+                                <connections>
+                                    <action selector="logOutButton:" destination="ctb-ld-8Aj" eventType="touchUpInside" id="Gu0-o3-61z"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="4yj-8W-mas"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="9N1-qc-xNa" firstAttribute="top" secondItem="4yj-8W-mas" secondAttribute="top" constant="20" id="Mfd-hJ-DoU"/>
+                            <constraint firstItem="4yj-8W-mas" firstAttribute="bottom" secondItem="S5g-JQ-Nxf" secondAttribute="bottom" constant="64" id="WB4-zG-KWz"/>
+                            <constraint firstItem="S5g-JQ-Nxf" firstAttribute="centerX" secondItem="aVl-oB-uuL" secondAttribute="centerX" id="Z7i-zO-qte"/>
+                            <constraint firstAttribute="trailing" secondItem="9N1-qc-xNa" secondAttribute="trailing" constant="18" id="ZNB-0X-JfS"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="3RI-Jf-xiI"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Cpf-IV-Wjg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1114.0909090909092" y="56.485355648535567"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="HsW-UP-kCn">
+            <objects>
+                <viewController id="z9x-6A-tzy" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8Se-Yo-fCx">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="884"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="OZz-kA-g9N"/>
+                        <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xKb-ku-5Xa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1849.0909090909092" y="56.485355648535567"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="pZn-ch-hti">
+            <objects>
+                <viewController id="IwP-UM-xy1" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="tZP-8H-8yj">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Fkt-k9-jr8"/>
+                        <color key="backgroundColor" red="0.37254901959999998" green="0.42745098040000001" blue="0.60392156860000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="czR-Dx-2KS"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gqw-2V-8Cy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-4325" y="1461"/>
+        </scene>
+        <!--Ayarlar-->
+        <scene sceneID="otL-bN-iax">
+            <objects>
+                <viewController id="bQN-8d-7df" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HhT-PT-nmd">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ra7-Lm-mRS"/>
+                        <color key="backgroundColor" systemColor="systemYellowColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Ayarlar" image="character.book.closed.pa" catalog="system" id="TbE-IR-LAm"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gag-7u-f3G" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2227" y="1481"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="KIx-PU-t3B">
+            <objects>
+                <tabBarController id="YQm-qs-kLa" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="LHc-vq-c2P"/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="047-Hu-8dq">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="cIL-nh-zkb" kind="relationship" relationship="viewControllers" id="ocM-3Y-U2b"/>
+                        <segue destination="RlO-fP-n86" kind="relationship" relationship="viewControllers" id="zju-nA-Jh5"/>
+                        <segue destination="bQN-8d-7df" kind="relationship" relationship="viewControllers" id="3pj-BH-8gm"/>
+                        <segue destination="s1y-Hm-1F4" kind="relationship" relationship="viewControllers" id="FdC-Ls-QLM"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cmd-wx-Sgd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2841.818181818182" y="675.9414225941423"/>
+        </scene>
+        <!--Ürünler-->
+        <scene sceneID="gWJ-ys-27T">
+            <objects>
+                <viewController id="RlO-fP-n86" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fIP-cQ-fa9">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="rHL-hA-nre"/>
+                        <color key="backgroundColor" red="0.53707763261258668" green="0.54955589770000002" blue="0.51395772603161982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Ürünler" image="externaldrive.fill.badge.wifi" catalog="system" id="88B-Wq-BIT"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ibk-2J-Wue" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1332.2727272727275" y="750"/>
+        </scene>
+        <!--Kampanyalar-->
+        <scene sceneID="pFE-h4-m08">
+            <objects>
+                <viewController id="s1y-Hm-1F4" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="baR-ra-0kb">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Uef-fh-3AZ"/>
+                        <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Kampanyalar" image="externaldrive.fill.badge.wifi" catalog="system" id="Itt-w8-NlO"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9Ic-sh-M9D" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3196" y="1787"/>
+        </scene>
+        <!--Ana Sayfa-->
+        <scene sceneID="MXF-H8-xgo">
+            <objects>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qQU-e5-sMl" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="cIL-nh-zkb" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Ana Sayfa" image="pencil.tip" catalog="system" id="Y5D-jP-Fh9"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NiY-1Z-fNP">
+                        <rect key="frame" x="0.0" y="62" width="440" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="2Bt-CY-ViQ" kind="relationship" relationship="rootViewController" id="QkG-Fh-fGu"/>
+                    </connections>
+                </navigationController>
+            </objects>
+            <point key="canvasLocation" x="-1332.2727272727275" y="62.761506276150634"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="f2l-fB-NhS">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="lep-zc-d7i" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Lr3-yQ-1Lq">
+                        <rect key="frame" x="0.0" y="124" width="440" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Y1a-11-zgp" kind="relationship" relationship="rootViewController" id="EUn-vd-qSi"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="34p-Rg-a1U" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-5205" y="692.88702928870293"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="ou9-FG-Pr2"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="character.book.closed.pa" catalog="system" width="115" height="128"/>
+        <image name="externaldrive.fill.badge.wifi" catalog="system" width="128" height="88"/>
+        <image name="pencil.tip" catalog="system" width="99" height="128"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemCyanColor">
+            <color red="0.1960784314" green="0.67843137249999996" blue="0.90196078430000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372550000005" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980000004" green="0.32156862749999998" blue="0.87058823529999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.18823529410000001" green="0.69019607839999997" blue="0.78039215689999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
