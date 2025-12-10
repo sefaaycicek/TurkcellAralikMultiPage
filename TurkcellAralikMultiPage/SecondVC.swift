@@ -21,6 +21,23 @@ class SecondVC: UIViewController {
     
     @IBAction func logOutButton(_ sender: Any) {
         self.tabBarController?.dismiss(animated: true)
+        /*
+        
+        // Bir önceki ekrana dönmek için
+        self.navigationController?.popViewController(animated: true)
+        
+        // Navigation ilk ekranına dönmek
+        self.navigationController?.popToRootViewController(animated: true)
+        
+        // Navigation Stack içerisindeki herhangi bir ekrana dönmek
+        
+        if let viewController = self.navigationController?.viewControllers.filter { $0 is ViewController }.first {
+            self.navigationController?.popToViewController(viewController, animated: true)
+        }
+        
+        // Ana sayfa -> listing -> detail -> cart -> payment -> thankyou
+         
+         */
     }
     
     

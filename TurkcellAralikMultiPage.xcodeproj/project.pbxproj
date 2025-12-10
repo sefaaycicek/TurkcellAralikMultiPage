@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DCCAE8F52EE98485004CB4E9 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = DCCAE8F42EE98485004CB4E9 /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		DC392DCD2EE840C400F7B477 /* TurkcellAralikMultiPage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TurkcellAralikMultiPage.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DCCAE8F52EE98485004CB4E9 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = TurkcellAralikMultiPage;
 			packageProductDependencies = (
+				DCCAE8F42EE98485004CB4E9 /* SnapKit */,
 			);
 			productName = TurkcellAralikMultiPage;
 			productReference = DC392DCD2EE840C400F7B477 /* TurkcellAralikMultiPage.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = DC392DC42EE840C400F7B477;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DCCAE8F32EE98485004CB4E9 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DC392DCE2EE840C400F7B477 /* Products */;
 			projectDirPath = "";
@@ -345,6 +354,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DCCAE8F32EE98485004CB4E9 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DCCAE8F42EE98485004CB4E9 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DCCAE8F32EE98485004CB4E9 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DC392DC52EE840C400F7B477 /* Project object */;
 }
